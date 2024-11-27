@@ -65,3 +65,7 @@ There are different parts of the pipeline, and thus we've broken this page down 
 3. `blast_hits_paired.tsv.gz`: Summarized BLASTN output for putative HV read pairs, giving, for each read pair and subject taxid:
         - The number of reads in the read pair with high-scoring matches to that taxid (`n_reads`).
         - The best bitscores of alignments to that taxid for each matching read (`bitscore_max` and `bitscore_min`)[^bitscore].
+
+# Detailed run output
+
+Given that most people are going to most often deal with the run output, we've decided it would be helpful to label what the different columns are for some of the key files. 
