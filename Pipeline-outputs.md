@@ -61,3 +61,7 @@ There are different parts of the pipeline, and thus we've broken this page down 
 [^bitscore]: If only one read aligns to the target, these two fields will be identical. If not, they will give the higher and lower of the best bitscores for the two reads in the pair..
 
 ## Validation (`configs/run_validation.config`)
+
+3. `blast_hits_paired.tsv.gz`: Summarized BLASTN output for putative HV read pairs, giving, for each read pair and subject taxid:
+        - The number of reads in the read pair with high-scoring matches to that taxid (`n_reads`).
+        - The best bitscores of alignments to that taxid for each matching read (`bitscore_max` and `bitscore_min`)[^bitscore].
